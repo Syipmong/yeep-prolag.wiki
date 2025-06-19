@@ -196,13 +196,13 @@ This page documents the release history and changes for the Yeep programming lan
 
 ## Upcoming Releases
 
-### Version 1.1.0 (Planned)
+### Version 1.2.0 (Planned)
 - **Function Support**: Function definitions and calls
 - **Control Flow**: If statements and loops
 - **Enhanced Data Types**: Arrays and basic objects
 - **Standard Library**: Built-in functions and utilities
 
-### Version 1.2.0 (Planned)
+### Version 1.3.0 (Planned)
 - **Module System**: Import/export functionality
 - **File I/O**: Reading and writing files
 - **String Manipulation**: Enhanced string operations
@@ -261,4 +261,4 @@ Yeep follows semantic versioning (SemVer):
 
 ---
 
-*For the most up-to-date information, check the [GitHub repository](https://github.com/itsthatblackhat/yeep-prolag) and follow the project for announcements.*
+*For the most up-to-date information, check the [GitHub repository](https://github.com/Syipmong/yeep-prolag) and follow the project for announcements.*
