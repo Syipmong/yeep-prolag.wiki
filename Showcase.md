@@ -634,7 +634,7 @@ Want to contribute your own Yeep projects to the showcase? We'd love to see what
 - **Collaborate**: Work together on larger projects
 - **Learn**: Study examples to improve your Yeep skills
 
-Visit the [GitHub repository](https://github.com/itsthatblackhat/yeep-prolag) to submit your projects and see more community examples!
+Visit the [GitHub repository](https://github.com/Syipmong/yeep-prolag) to submit your projects and see more community examples!
 
 ---
 

@@ -398,4 +398,4 @@ function_name(parameter1, parameter2, ...) -> return_type
 
 ---
 
-The Yeep standard library is continuously evolving. Check the [GitHub repository](https://github.com/itsthatblackhat/yeep-prolag) for the latest updates and feature additions. For language specification details, see the [Language Reference](Language-Reference).
+The Yeep standard library is continuously evolving. Check the [GitHub repository](https://github.com/Syipmong/yeep-prolag) for the latest updates and feature additions. For language specification details, see the [Language Reference](Language-Reference).

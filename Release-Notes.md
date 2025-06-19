@@ -2,8 +2,31 @@
 
 This page documents the release history and changes for the Yeep programming language.
 
-## Version 1.0.8 (Latest)
-*Released: December 2024*
+## Version 1.1.0 (Latest)
+*Released: June 2025*
+
+### 🎉 New Features
+- **VS Code Extension Published**: Official Yeep language support available on VS Code Marketplace
+- **GitHub Linguist Preparation**: Added `.gitattributes` and language definition files for GitHub recognition
+- **Enhanced Documentation**: Complete wiki with 16 comprehensive pages
+- **Language Recognition**: Syntax highlighting and language support in VS Code
+
+### 🔧 Improvements
+- **Professional Documentation**: Comprehensive wiki covering all aspects of Yeep
+- **Community Ready**: Extension and documentation ready for public adoption
+- **GitHub Integration**: Proper language configuration for GitHub repository recognition
+- **Developer Experience**: Full IDE support with syntax highlighting
+
+### 📚 Documentation
+- Complete wiki deployment with all 16 documentation pages
+- Professional VS Code extension with syntax highlighting
+- GitHub Linguist submission preparation
+- Community contribution guidelines
+
+---
+
+## Version 1.0.8
+*Released: June 2025*
 
 ### 🎉 New Features
 - **Professional Windows Installer**: Complete rewrite of `install.bat` with robust error handling
@@ -32,7 +55,7 @@ This page documents the release history and changes for the Yeep programming lan
 ---
 
 ## Version 1.0.7
-*Released: December 2024*
+*Released: June 2025*
 
 ### 🔧 Improvements
 - Enhanced installer robustness and error handling
@@ -47,7 +70,7 @@ This page documents the release history and changes for the Yeep programming lan
 ---
 
 ## Version 1.0.6
-*Released: December 2024*
+*Released: June 2025*
 
 ### 🔧 Improvements
 - Refined installation process with better error messages
@@ -62,7 +85,7 @@ This page documents the release history and changes for the Yeep programming lan
 ---
 
 ## Version 1.0.5
-*Released: December 2024*
+*Released: June 2025*
 
 ### 🔧 Improvements
 - Updated installer with better user feedback
@@ -77,7 +100,7 @@ This page documents the release history and changes for the Yeep programming lan
 ---
 
 ## Version 1.0.4
-*Released: December 2024*
+*Released: June 2025*
 
 ### 🔧 Improvements
 - Professional installer redesign
@@ -92,7 +115,7 @@ This page documents the release history and changes for the Yeep programming lan
 ---
 
 ## Version 1.0.3
-*Released: December 2024*
+*Released: June 2025*
 
 ### 🔧 Improvements
 - Initial professional installer implementation
@@ -107,7 +130,7 @@ This page documents the release history and changes for the Yeep programming lan
 ---
 
 ## Version 1.0.2
-*Released: December 2024*
+*Released: June 2025*
 
 ### 🔧 Improvements
 - Basic Windows installer support
@@ -122,7 +145,7 @@ This page documents the release history and changes for the Yeep programming lan
 ---
 
 ## Version 1.0.1
-*Released: December 2024*
+*Released: June 2025*
 
 ### 🔧 Improvements
 - Core interpreter implementation
@@ -137,7 +160,7 @@ This page documents the release history and changes for the Yeep programming lan
 ---
 
 ## Version 1.0.0
-*Released: December 2024*
+*Released: June 2025*
 
 ### 🎉 Initial Release
 - **Core Language Features**:

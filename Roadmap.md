@@ -4,18 +4,20 @@ This page outlines the planned development roadmap for the Yeep programming lang
 
 ## Current Status
 
-### Version 1.0.8 (Current)
+### Version 1.1.0 (Current)
 - ✅ Core interpreter functionality
 - ✅ Basic arithmetic and logical operations
 - ✅ Variable assignment and printing
 - ✅ Professional Windows installer
 - ✅ Cross-platform build system
 - ✅ Comprehensive documentation
+- ✅ VS Code extension published
+- ✅ GitHub language recognition preparation
 
-## Short-term Goals (Next 3-6 Months)
+## Short-term Goals (Next 1-2 Months)
 
-### Version 1.1.0 - Control Flow
-**Target: Q1 2025**
+### Version 1.2.0 - Control Flow
+**Target: July 2025**
 
 #### New Language Features
 - **Conditional Statements**
@@ -50,8 +52,8 @@ This page outlines the planned development roadmap for the Yeep programming lang
 - Improved error reporting with line numbers
 - Better memory management for complex expressions
 
-### Version 1.2.0 - Functions
-**Target: Q2 2025**
+### Version 1.3.0 - Functions
+**Target: August 2025**
 
 #### Function System
 - **Function Definitions**
@@ -77,8 +79,8 @@ This page outlines the planned development roadmap for the Yeep programming lang
 - Mathematical functions
 - Type conversion functions
 
-### Version 1.3.0 - Data Structures
-**Target: Q3 2025**
+### Version 1.4.0 - Data Structures
+**Target: September 2025**
 
 #### Arrays
 - **Array Creation and Access**
@@ -377,9 +379,10 @@ This roadmap is a living document that evolves based on community feedback, tech
 - **Community Calls**: Join quarterly planning sessions
 - **Newsletter**: Subscribe for major announcements
 
-For the most current information and to contribute to planning, visit the [GitHub repository](https://github.com/itsthatblackhat/yeep-prolag) and join our community discussions.
+For the most current information and to contribute to planning, visit the [GitHub repository](https://github.com/Syipmong/yeep-prolag) and join our community discussions.
 
 ---
 
-*Last updated: December 2024*
+*Last updated: June 2025*
+*Next review: July 2025*
 *Next review: March 2025*

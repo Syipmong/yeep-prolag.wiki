@@ -209,7 +209,7 @@ If your system doesn't meet these requirements or you encounter compatibility is
 
 1. **Check the [Troubleshooting Guide](Troubleshooting)** for common solutions
 2. **Review the [Installation Guide](Installation-Guide)** for platform-specific instructions
-3. **Search [GitHub Issues](https://github.com/itsthatblackhat/yeep-prolag/issues)** for similar problems
+3. **Search [GitHub Issues](https://github.com/Syipmong/yeep-prolag/issues)** for similar problems
 4. **Create a new issue** with your system specifications if needed
 
-For the most current compatibility information, check the [GitHub repository](https://github.com/itsthatblackhat/yeep-prolag) and project announcements.
+For the most current compatibility information, check the [GitHub repository](https://github.com/Syipmong/yeep-prolag) and project announcements.
